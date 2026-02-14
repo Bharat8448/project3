@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>">
+</head>
+
+<body>
+    <!-- Paper Shatter Overlay -->
+    <div id="shatter-overlay" class="shatter-overlay"></div>
+
+    <div class="background-animation" id="background-animation">
+        <!-- Floating hearts and particles will be added here via JS -->
+    </div>
+
+
+    <!-- Hidden Easter Egg Heart -->
+    <div id="easter-egg-heart"
+        style="position: fixed; bottom: 20px; right: 20px; font-size: 2rem; cursor: pointer; z-index: 1000; opacity: 0.5;">
+        ❤️</div>
+
+
+
+
+    <main id="main-container">
+        <!-- Section 1: Introduction -->
+        <section id="intro-screen" class="screen visible">
+            <div class="quote-container">
+                <p id="typing-text"></p>
+            </div>
+
+        </section>
+
+        <!-- Section 2: The Question -->
+        <section id="question-screen" class="screen hidden">
+            <h1 class="main-title">Will You Be My Valentine Priyanka?</h1>
+            <div class="buttons-container">
+                <button id="yes-btn" class="btn yes-btn">YES ❤️</button>
+                <button id="no-btn" class="btn no-btn">NO 💔</button>
+            </div>
+            <div id="no-message" class="no-message"></div>
+        </section>
+
+        <!-- Section 3: Celebration -->
+        <section id="celebration-screen" class="screen hidden">
+            <div class="celebration-content">
+                <h1 class="celebration-title">I KNEW IT! ❤️</h1>
+                <p class="final-quote">"You just made this the most beautiful day of my life. I love you forever."</p>
+                <div class="heart-pulse">💖</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
